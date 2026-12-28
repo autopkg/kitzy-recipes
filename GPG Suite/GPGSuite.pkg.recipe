@@ -19,7 +19,7 @@
 			<key>Arguments</key>
 			<dict>
 				<key>source_pkg</key>
-				<string>%pathname%/Install.pkg</string>
+				<string>%RECIPE_CACHE_DIR%/downloads/%NAME%.dmg/Install.pkg</string>
 				<key>pkg_path</key>
 				<string>%RECIPE_CACHE_DIR%/GPGSuite-%version%.pkg</string>
 			</dict>
