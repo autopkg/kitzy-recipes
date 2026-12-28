@@ -7,4 +7,4 @@ ParentRecipe: com.github.almenscorner.download.Claude
 Process:
 - Processor: AppPkgCreator
   Arguments:
-    app_path: '%RECIPE_CACHE_DIR%/%NAME%.app'
+    app_path: '%RECIPE_CACHE_DIR%/unpacked/Claude.app'
